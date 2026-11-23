@@ -1,9 +1,9 @@
 {
-  "versionName": "1.0.2",
-  "versionCode": 10002,
+  "versionName": "1.0.3",
+  "versionCode": 10003,
   "package": "br.go.goianesia.transportesanitario.lite",
   "apkUrl": "https://github.com/elciofsampaio-web/transporte-sanitario-lite-releases/raw/main/Transporte-Sanitario-Lite.apk",
-  "sha256": "d8c30e13c7828773ff68817dd5ab1d4ea8381a8b5c56ac3e762a049246a22270",
+  "sha256": "c86e3d18bf68cbb906b297d9e700dbd86ff27a9eb3fbcaaf8558cd3589f6a831",
   "certSha256": "5bf9af773363da523e66a28c73c13f206fd76e4309d452618ac1b6264eb21108",
-  "notes": "Ficha do paciente em uma única folha A4 com as três assinaturas; data de nascimento digitável (DD/MM/AAAA). Atualiza por cima da versão anterior sem apagar as fichas."
+  "notes": "Logomarca de Goianésia no cabeçalho dos PDFs (ficha e checklists) e assinaturas em azul #2458A6. Atualiza por cima da versão anterior sem apagar as fichas."
 }
