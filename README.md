@@ -6,10 +6,10 @@ Catálogo público do APK. **Sem código-fonte e sem dados de pacientes.**
 
 https://github.com/elciofsampaio-web/transporte-sanitario-lite-releases/raw/main/Transporte-Sanitario-Lite.apk
 
-Versão atual: **1.0.3** (versionCode 10003) · Android 6.0 ou superior.
+Versão atual: **1.0.4** (versionCode 10004) · Android 6.0 ou superior.
 
 Conferência do arquivo (`SHA256.txt`):
-- SHA-256 do APK: `c86e3d18bf68cbb906b297d9e700dbd86ff27a9eb3fbcaaf8558cd3589f6a831`
+- SHA-256 do APK: `4db01173d8e75f7561b93452edfcb108d75b1356252d08e7beed3c2d356784a1`
 - Certificado de assinatura (SHA-256): `5bf9af773363da523e66a28c73c13f206fd76e4309d452618ac1b6264eb21108`
 
 ## Instalar
@@ -28,6 +28,7 @@ os registros ficam salvos somente no aparelho.
 
 ## Histórico
 
+- **1.0.4**: ficha do paciente com a opção "Consulta ou retorno" na seção 2.
 - **1.0.3**: logomarca de Goianésia no cabeçalho dos PDFs; assinaturas em azul #2458A6.
 - **1.0.2**: ficha do paciente em uma única folha A4 com as três assinaturas; data de nascimento digitável (DD/MM/AAAA).
 - **1.0.1**: assinatura em retrato e paisagem (traço sob o dedo, área maior na horizontal, traços preservados ao girar, tinta azul-escura).
