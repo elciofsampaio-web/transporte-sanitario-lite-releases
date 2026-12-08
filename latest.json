@@ -1,9 +1,9 @@
 {
-  "versionName": "1.0.4",
-  "versionCode": 10004,
+  "versionName": "1.0.5",
+  "versionCode": 10005,
   "package": "br.go.goianesia.transportesanitario.lite",
   "apkUrl": "https://github.com/elciofsampaio-web/transporte-sanitario-lite-releases/raw/main/Transporte-Sanitario-Lite.apk",
-  "sha256": "4db01173d8e75f7561b93452edfcb108d75b1356252d08e7beed3c2d356784a1",
+  "sha256": "77f32fb38b92481f3afc94ed6318c42af8f65f14f6d041db218e72d2004f9eab",
   "certSha256": "5bf9af773363da523e66a28c73c13f206fd76e4309d452618ac1b6264eb21108",
-  "notes": "Ficha do paciente: nova opção \"Consulta ou retorno\" na seção 2. Atualiza por cima da versão anterior sem apagar as fichas."
+  "notes": "Evidências das assinaturas: GPS no ato (ou \"Localização indisponível\"), data/hora com segundos, código da assinatura, chave do Android Keystore, auditoria, versões e retificações, evidencias.json no PDF. Atualiza por cima sem apagar as fichas."
 }
