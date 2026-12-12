@@ -1,9 +1,9 @@
 {
-  "versionName": "1.0.5",
-  "versionCode": 10005,
+  "versionName": "1.0.6",
+  "versionCode": 10006,
   "package": "br.go.goianesia.transportesanitario.lite",
   "apkUrl": "https://github.com/elciofsampaio-web/transporte-sanitario-lite-releases/raw/main/Transporte-Sanitario-Lite.apk",
-  "sha256": "77f32fb38b92481f3afc94ed6318c42af8f65f14f6d041db218e72d2004f9eab",
+  "sha256": "da540c3fb77a3e9d77e3ee26a77a2d1eb66b0568e6e6f3d8769bcf2c8d27e258",
   "certSha256": "5bf9af773363da523e66a28c73c13f206fd76e4309d452618ac1b6264eb21108",
-  "notes": "Evidências das assinaturas: GPS no ato (ou \"Localização indisponível\"), data/hora com segundos, código da assinatura, chave do Android Keystore, auditoria, versões e retificações, evidencias.json no PDF. Atualiza por cima sem apagar as fichas."
+  "notes": "Menu ⋮ nas fichas, lixeira com restauração, ficha \"Assinada\" a partir da 1ª assinatura, seleção múltipla e compartilhamento de vários PDFs separados. Atualiza por cima sem apagar as fichas."
 }
